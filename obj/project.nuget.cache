@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "uFN0TmjJ/F8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ragho\\Downloads\\Employee Registration App\\Employee Registration App\\Employee Registration App\\Employee Registration App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ragho\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\ragho\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\ragho\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\ragho\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

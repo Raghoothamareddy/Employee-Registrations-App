@@ -1,0 +1,59 @@
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\bin\Debug\net6.0\appsettings.json
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.staticwebassets.runtime.json
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.exe
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.deps.json
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.runtimeconfig.json
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.dll
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.pdb
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.AssemblyInfo.cs
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.RazorAssemblyInfo.cache
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.RazorAssemblyInfo.cs
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\scopedcss\bundle\Employee Registration App.styles.css
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\scopedcss\projectbundle\Employee Registration App.bundle.scp.css
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.dll
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\refint\Employee Registration App.dll
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.pdb
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.genruntimeconfig.cache
+C:\Users\Admin\source\repos\Employee Registration App\Employee Registration App\obj\Debug\net6.0\ref\Employee Registration App.dll
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\bin\Debug\net6.0\appsettings.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.staticwebassets.runtime.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.staticwebassets.endpoints.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.exe
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.deps.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.runtimeconfig.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.dll
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\bin\Debug\net6.0\Employee Registration App.pdb
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\rpswa.dswa.cache.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.AssemblyInfoInputs.cache
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.AssemblyInfo.cs
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.csproj.CoreCompileInputs.cache
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.RazorAssemblyInfo.cache
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.RazorAssemblyInfo.cs
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\rjimswa.dswa.cache.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\scopedcss\bundle\Employee Registration App.styles.css
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\scopedcss\projectbundle\Employee Registration App.bundle.scp.css
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\staticwebassets.build.json.cache
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.dll
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\refint\Employee Registration App.dll
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.pdb
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\Employee Registration App.genruntimeconfig.cache
+C:\Users\ragho\Downloads\Employee Registration App\Employee Registration App\Employee Registration App\obj\Debug\net6.0\ref\Employee Registration App.dll

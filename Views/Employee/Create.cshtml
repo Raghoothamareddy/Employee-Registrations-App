@@ -1,0 +1,30 @@
+﻿@model Employee_Registration_App.Models.Employee
+
+<h2>Create Employee</h2>
+
+<form asp-controller="Employee" asp-action="Create" method="post">
+    <div class="form-group">
+        <label for="FirstName">First Name:</label>
+        <input type="text" class="form-control" asp-for="FirstName">
+        <span asp-validation-for="FirstName" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="LastName">Last Name:</label>
+        <input type="text" class="form-control" asp-for="LastName">
+        <span asp-validation-for="LastName" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="Email">Email:</label>
+        <input type="email" class="form-control" asp-for="Email">
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label for="Phone">Phone:</label>
+        <input type="text" class="form-control" asp-for="Phone">
+        <span asp-validation-for="Phone" class="text-danger"></span>
+    </div>
+    <!-- Add other input fields here -->
+
+    <button type="submit" class="btn btn-primary">Create</button>
+</form>
+
